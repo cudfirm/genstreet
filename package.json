@@ -1,0 +1,11 @@
+{
+  "name": "genstreet",
+  "private": true,
+  "scripts": {
+    "migrate:local": "wrangler d1 migrations apply genstreet-db --local",
+    "migrate:remote": "wrangler d1 migrations apply genstreet-db --remote",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
